@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>قائمة مهامي</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>قائمة مهامي</h1>
+        <p>كن منظّمًا ومنتجًا</p>
+    </header>
+
+
+    <main class="main-content">
+
+        <section class="add-section">
+
+            <input type="text" id="taskInput" placeholder="اكتب مهمتك هنا..." >
+
+            <button id="addBtn">إضافة </button>
+
+        </section>
+
+
+        <section class="controls">
+
+            <div class="filter-buttons">
+
+                <button class="filter-btn active" data-filter="all"> الكل</button>
+
+                <button class="filter-btn" data-filter="active"> النشطة</button>
+
+                <button class="filter-btn" data-filter="completed"> المكتملة</button>
+
+            </div>
+
+            <button id="clearCompletedBtn"> حذف المكتملة </button>
+
+        </section>
+
+
+        <ul id="taskList" class="task-list"></ul>
+
+
+        <div id="emptyState" class="empty-state">
+
+            <div class="empty-icon">☑</div>
+
+            <p>لا توجد مهام بعد. أضف مهمة من الأعلى!</p>
+
+        </div>
+
+
+        <div class="counter"> المهام المتبقية:<span id="activeCount">0</span>
+        </div>
+
+    </main>
+
+
+    <footer class="footer"> جامعة الأقصى - كلية الإدارة - تصميم وإدارة مواقع الإنترنت 1 </footer>
+
+</body>
+</html>
